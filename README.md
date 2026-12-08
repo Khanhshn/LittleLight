@@ -2,9 +2,15 @@
 
 Game sinh tồn 2D được xây dựng bằng Unity 6000.4.7f1, hỗ trợ Tiếng Việt và English.
 
-## Bản cập nhật 1.0.4 — chờ phát hành
+## Bản cập nhật 1.0.4
 
-Hai bản build 1.0.4 đã hoàn tất kiểm tra cục bộ. ZIP Windows và APK chưa được tải lên GitHub Releases; các thay đổi bên dưới thuộc bản 1.0.4 đang chuẩn bị phát hành.
+Trạng thái cập nhật ngày 08/12/2026:
+
+- **Đã merge:** [PR #1](https://github.com/Khanhshn/LittleLight/pull/1) đã đưa README, ghi chú phiên bản và checksum 1.0.4 vào nhánh `main`.
+- **Bản cài đặt:** Windows ZIP và Android APK 1.0.4 đã build và kiểm tra cục bộ, chưa có trên GitHub Releases.
+- **Bản tải được:** [1.0.0](https://github.com/Khanhshn/LittleLight/releases/tag/v1.0.0). Việc merge tài liệu không thay thế các tệp cài đặt trong Releases.
+
+Các thay đổi của bản build 1.0.4:
 
 - Mobile: máu → vàng → EXP ở góc trái trên; vũ khí xếp dọc giữa mép trái; pause ở góc phải trên.
 - Đồng hồ, tên khu vực, chương/màn và thông tin rương được căn giữa theo chiều ngang trên mobile.
